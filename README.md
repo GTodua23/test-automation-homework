@@ -1,1 +1,1 @@
-# test-automation-homework
+# კრედოს ავტომატიზაციის კურის,გიორგი
